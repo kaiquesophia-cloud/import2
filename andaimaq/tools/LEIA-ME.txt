@@ -1,0 +1,12 @@
+Scripts de consulta (somente leitura) ao Google Analytics e Search Console.
+
+Credencial da conta de serviço:
+- A chave NÃO fica aqui. Os scripts leem do ambiente a variável GA_SA_JSON,
+  que contém o conteúdo do arquivo sa.json (conta de serviço do projeto).
+- Alternativa local: colocar o arquivo em ../gsc/sa.json (usado só se a
+  variável GA_SA_JSON não existir).
+- A variável é cadastrada nas configurações do ambiente (nunca no repositório).
+
+Uso:
+  python3 tools/ga.py  POST "<url da API do Analytics>" corpo.json
+  python3 tools/gsc.py POST "<caminho da API do Search Console>" corpo.json
